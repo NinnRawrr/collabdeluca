@@ -16,9 +16,7 @@
     <nav class="navbar navbar-expand-md navbar-dark bg-primary mb-4">
         <div class="container">
 
-            <a class="navbar-brand" href="{{ route('reservasi.index') }}">🏨 Hotel Kita</a>
-
-            <a class="navbar-brand" href="{{ route('dashboard') }}">🏨 Hotel Kita</a>
+            <a class="navbar-brand" href="{{ route('dashboard') }}">🏨 DELUCA</a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama">
                 <span class="navbar-toggler-icon"></span>
